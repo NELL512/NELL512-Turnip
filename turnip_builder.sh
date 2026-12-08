@@ -24,7 +24,7 @@ prepare_ndk(){
 
 compile_mesa() {
     local repo_url="https://gitlab.freedesktop.org/mesa/mesa.git"
-    local branch="main"
+    local branch="mesa-26.3.1"
     local build_name="Build Turnip NELL512 A10"
     local output_tag="Build Turnip NELL512 A10"
 
